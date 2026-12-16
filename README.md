@@ -9,4 +9,4 @@ Practicar consultas SQL en BigQuery uniendo las tablas `vfgh` y `clientes`.
 - Cliente principal: Juan.
 
 ## Gráfico de ingresos
-![Gráfico de ingresos por ciudad](Captura de pantalla 2026-12-16 150547.png)
+![Gráfico de ingresos](Captura%20de%20pantalla%202026-12-16%20150547.png)
